@@ -1,14 +1,22 @@
 {
     "name": "sola-js",
     "private": true,
+    "type": "module",
     "devDependencies": {
+        "@eslint/js": "latest",
         "@types/bun": "latest",
+        "@typescript-eslint/eslint-plugin": "latest",
+        "@typescript-eslint/parser": "latest",
+        "eslint": "latest",
+        "globals": "^16.3.0",
         "prettier": "latest"
     },
     "peerDependencies": {
         "typescript": "^5"
     },
     "scripts": {
+        "lint": "eslint . --ext .ts,.js",
+        "lint:fix": "eslint . --ext .ts,.js --fix",
         "format": "prettier --write .",
         "format:check": "prettier --check ."
     }
