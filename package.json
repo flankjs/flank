@@ -1,5 +1,4 @@
 {
-    "name": "sola-js",
     "private": true,
     "type": "module",
     "workspaces": [

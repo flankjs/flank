@@ -1,4 +1,4 @@
-# Sola JS
+# Flank JS
 
 A monorepo of publishable JavaScript/TypeScript library packages.
 
