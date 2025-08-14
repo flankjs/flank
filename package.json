@@ -2,6 +2,9 @@
     "name": "sola-js",
     "private": true,
     "type": "module",
+    "workspaces": [
+        "packages/*"
+    ],
     "devDependencies": {
         "@eslint/js": "latest",
         "@types/bun": "latest",
@@ -9,12 +12,13 @@
         "@typescript-eslint/parser": "latest",
         "eslint": "latest",
         "globals": "^16.3.0",
-        "prettier": "latest"
-    },
-    "peerDependencies": {
+        "prettier": "latest",
         "typescript": "^5"
     },
     "scripts": {
+        "build": "bun run --cwd packages/* build",
+        "test": "bun run --cwd packages/* test",
+        "clean": "bun run --cwd packages/* clean",
         "lint": "eslint . --ext .ts,.js",
         "lint:fix": "eslint . --ext .ts,.js --fix",
         "format": "prettier --write .",

@@ -1,0 +1,21 @@
+{
+    "name": "@sola-js/example",
+    "version": "0.0.1",
+    "type": "module",
+    "sideEffects": false,
+    "exports": {
+        ".": "./dist/index.js",
+        "./foo": "./dist/foo/index.js",
+        "./bar": "./dist/bar/index.js"
+    },
+    "files": [
+        "dist"
+    ],
+    "scripts": {
+        "build": "bun build.ts",
+        "build:clean": "bun build.ts clean",
+        "build:transpile": "bun build.ts transpile",
+        "build:types": "bun build.ts types",
+        "test": "bun test"
+    }
+}
