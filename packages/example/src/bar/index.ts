@@ -1,3 +1,5 @@
+import { BarHelper } from './helper';
+
 export function bar() {
-    return 'bar';
+    return new BarHelper('bar').value;
 }
